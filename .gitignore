@@ -1,0 +1,41 @@
+# gem5 output directories
+m5out/
+*.out
+
+# Compiled binaries
+workloads/hello_world
+workloads/benchmark_tests
+*.o
+*.exe
+
+# gem5 build artifacts
+gem5/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Results (keep RESULTS.md, but ignore generated analysis)
+results/analysis_summary.txt
