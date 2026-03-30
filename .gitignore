@@ -39,3 +39,6 @@ Thumbs.db
 
 # Results (keep RESULTS.md, but ignore generated analysis)
 results/analysis_summary.txt
+
+# Assignment prompt file
+prompt.txt
